@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TRUSTGAIN SERVICES PRIVATE LIMITED | Official Direct Selling & Ration Empowerment Portal</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+  <!-- VIEW 1: PUBLIC CORPORATE WEBSITE (Strictly Public & Members Only — Zero Admin Option) -->
+  <div id="publicView">
+    <header class="pub-navbar">
+      <div class="brand-box" onclick="showPublicPage('home')">
+        <img src="/assets/logo.jpeg" alt="Trustgain Services Logo" />
+        <div>
+          <div class="brand-title">TRUSTGAIN SERVICES</div>
+          <div class="brand-sub">PRIVATE LIMITED</div>
+        </div>
+      </div>
+
+      <nav class="pub-nav-links" id="pubNavLinks">
+        <a onclick="showPublicPage('home')" id="nav-home" class="active">Home</a>
+        <a onclick="showPublicPage('event')" id="nav-event">Event</a>
+        <a onclick="showPublicPage('donation')" id="nav-donation">Donation</a>
+        <a onclick="showPublicPage('about')" id="nav-about">About</a>
+        <a onclick="showPublicPage('blog')" id="nav-blog">Blog</a>
+        <a onclick="showPublicPage('contact')" id="nav-contact">Contact Us</a>
+      </nav>
+
+      <div class="pub-auth-btns">
+        <button class="btn btn-outline" style="color:#fff; border-color:#10b981;" onclick="openLoginModal()">Login</button>
+        <button class="btn btn-gold" onclick="showPublicPage('register')">Registration</button>
+      </div>
+    </header>
+
+    <!-- HOME SECTION -->
+    <div id="page-home" class="pub-page">
+      <section class="hero-banner">
+        <div>
+          <span class="hero-tag">16 YEARS OF TRUSTED COMMUNITY EMPOWERMENT</span>
+          <h1>Securing Every Indian Family’s Monthly Ration & Financial Freedom</h1>
+          <p>
+            Join <strong>Trustgain Services Private Limited</strong> — India’s transparent, product-backed 2×20 spillover matrix & monthly household ration ecosystem. Empower families through food security, children’s education, community healthcare, and sustainable direct-selling income.
+          </p>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <button class="btn btn-primary" onclick="showPublicPage('register')">Join Free & Get Member ID</button>
+            <button class="btn btn-gold" onclick="showPublicPage('donation')">Donate & Help Families</button>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat-box"><h3>₹950</h3><span>Monthly Ration Kit (450 BV)</span></div>
+            <div class="hero-stat-box"><h3>20 Levels</h3><span>Spillover Matrix Payout</span></div>
+            <div class="hero-stat-box"><h3>11 + 1 Free</h3><span>Monthly Ration Loyalty</span></div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="/assets/logo.jpeg" alt="Trustgain Emblem" />
+          <h3 style="color:#fff; margin-bottom:6px;">TRUSTGAIN SERVICES PVT. LTD.</h3>
+          <p style="font-size:13px; color:#e2e8f0; margin-bottom:16px;">
+            "When One Family Rises, an Entire Community Prospers. Start Your Journey Today."
+          </p>
+          <button class="btn btn-primary" style="width:100%;" onclick="openLoginModal()">Member Panel Login</button>
+        </div>
+      </section>
+
+      <section class="pub-section">
+        <div class="section-header">
+          <h2>Our Pillars of Social Service & Community Growth</h2>
+          <p>Every ration kit purchase and community contribution directly supports household nutrition, children’s education, and humanitarian relief across India.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <img src="/assets/real_food_children.jpg" alt="Volunteers Serving Food to Poor Children" class="card-img" />
+            <span class="slogan-pill">"No Kitchen Should Sleep Empty Tonight"</span>
+            <h3 style="color:var(--navy); margin-bottom:8px;">Food Support & Monthly Ration Mission</h3>
+            <p style="font-size:14px; color:var(--text-muted); margin-bottom:14px;">
+              Delivering monthly Annapurna Complete Kits, hot nutritious meals, and essential grocery packs to member households and underprivileged families so every home lives with dignity.
+            </p>
+            <button class="btn btn-outline btn-sm" onclick="showPublicPage('register')">Join Our Mission</button>
+          </div>
+
+          <div class="card">
+            <img src="/assets/real_edu_children.jpg" alt="Children's Education Support" class="card-img" />
+            <span class="slogan-pill">"One Book, One Pen Can Change a Child's Life"</span>
+            <h3 style="color:var(--navy); margin-bottom:8px;">Children's Education & Shiksha Jyoti</h3>
+            <p style="font-size:14px; color:var(--text-muted); margin-bottom:14px;">
+              Providing school bags, notebooks, stationery kits, and educational scholarships so children from low-income families never have to drop out of school.
+            </p>
+            <button class="btn btn-outline btn-sm" onclick="showPublicPage('donation')">Support Education</button>
+          </div>
+
+          <div class="card">
+            <img src="/assets/real_volunteer_bags.jpg" alt="Community Care and Health Support" class="card-img" />
+            <span class="slogan-pill">"Healthy Families Build a Stronger Nation"</span>
+            <h3 style="color:var(--navy); margin-bottom:8px;">Swasthya Raksha & Community Care</h3>
+            <p style="font-size:14px; color:var(--text-muted); margin-bottom:14px;">
+              Organizing free medical health checkup camps, essential medicine distribution, and family nutrition drives in rural and semi-urban communities.
+            </p>
+            <button class="btn btn-outline btn-sm" onclick="showPublicPage('donation')">Support Healthcare</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- EVENT SECTION (Real Donation & Social Work Photos + Motivational Copy + All Buttons Navigate to Registration) -->
+    <div id="page-event" class="pub-page hidden">
+      <section class="pub-section">
+        <div class="section-header">
+          <h2>Social Welfare Drives, Donation Events & Community Outreach</h2>
+          <p>"True Happiness Is Found in Serving Humanity — Join Hands With Trustgain Services to Feed, Educate, and Uplift Families."</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <img src="/assets/real_food_elders.jpg" alt="Serving Meals to Needy Families and Elders" class="card-img" />
+            <span class="badge badge-active">FOOD DISTRIBUTION DRIVE</span>
+            <h3 style="margin:10px 0; color:var(--navy);">Mega Annapurna Food & Ration Distribution Camp</h3>
+            <p style="font-size:14px; color:var(--text-muted); margin-bottom:14px;">
+              Our field volunteers and registered associates come together every month to serve hot nutritious meals and distribute rice, pulses, cooking oil, and essential household rations to poor families and senior citizens. Join our network to be part of this noble mission.
+            </p>
+            <button class="btn btn-primary" style="width:100%;" onclick="showPublicPage('register')">Join & Register Now</button>
+          </div>
+
+          <div class="card">
+            <img src="/assets/real_edu_children.jpg" alt="Children's Education Support Event" class="card-img" />
+            <span class="badge badge-pending">EDUCATION EMPOWERMENT</span>
+            <h3 style="margin:10px 0; color:var(--navy);">Children's School Kit & Scholarship Distribution</h3>
+            <p style="font-size:14px; color:var(--text-muted); margin-bottom:14px;">
+              "Every Child Deserves the Light of Education." Trustgain Services distributes free school bags, books, stationery, and tuition support to bright children from underprivileged backgrounds across Odisha and India.
+            </p>
+            <button class="btn btn-gold" style="width:100%;" onclick="showPublicPage('register')">Register to Participate</button>
+          </div>
+
+          <div class="card">
+            <img src="/assets/real_volunteer_bags.jpg" alt="Community Welfare and Medical Relief Camp" class="card-img" />
+            <span class="badge badge-active">SOCIAL & MEDICAL RELIEF</span>
+            <h3 style="margin:10px 0; color:var(--navy);">Community Health Checkup & Relief Kit Drive</h3>
+            <p style="font-size:14px; color:var(--text-muted); margin-bottom:14px;">
+              Dedicated doctors and Trustgain volunteers conduct free general health screenings, maternal nutrition support, and essential relief kit distribution for families who need care the most.
+            </p>
+            <button class="btn btn-primary" style="width:100%;" onclick="showPublicPage('register')">Register & Join Team</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- DONATION SECTION (Real Photos + Motivational Slogans + Direct Contribution Details) -->
+    <div id="page-donation" class="pub-page hidden">
+      <section class="pub-section">
+        <div class="section-header">
+          <h2>Donate for Food Support, Children's Education & Medical Relief</h2>
+          <p>"Your Small Contribution Today Can Fill an Empty Plate, Educate a Child, and Save a Life Tomorrow."</p>
+        </div>
+
+        <div class="grid-3" style="margin-bottom:28px;">
+          <div class="card">
+            <img src="/assets/real_ration_crate.jpg" alt="Monthly Household Ration Kit" class="card-img" />
+            <span class="slogan-pill">"Share a Meal, Share a Smile"</span>
+            <h3 style="color:var(--navy); margin-bottom:8px;">Sponsor a Family Ration Kit (₹950)</h3>
+            <p style="font-size:14px; color:var(--text-muted); margin-bottom:12px;">
+              Your ₹950 contribution provides a full 30-day household ration kit containing rice, dal, cooking oil, grains, and essential nutrition to a struggling family.
+            </p>
+            <button class="btn btn-primary btn-sm" onclick="openInquiryModal()">Sponsor Food Kit</button>
+          </div>
+
+          <div class="card">
+            <img src="/assets/real_edu_supplies.jpg" alt="Donate School Supplies in India" class="card-img" />
+            <span class="slogan-pill">"Educate a Child, Empower the Nation"</span>
+            <h3 style="color:var(--navy); margin-bottom:8px;">Children's Education & Book Fund</h3>
+            <p style="font-size:14px; color:var(--text-muted); margin-bottom:12px;">
+              Help us supply school bags, notebooks, pens, and educational kits to prevent school dropouts and brighten the future of underprivileged students.
+            </p>
+            <button class="btn btn-gold btn-sm" onclick="openInquiryModal()">Support Children's Education</button>
+          </div>
+
+          <div class="card">
+            <img src="/assets/real_food_children.jpg" alt="Feeding Hungry Children and Families" class="card-img" />
+            <span class="slogan-pill">"Care, Compassion & Healing"</span>
+            <h3 style="color:var(--navy); margin-bottom:8px;">Community Meal & Health Support</h3>
+            <p style="font-size:14px; color:var(--text-muted); margin-bottom:12px;">
+              Support daily hot meal drives, free health checkup camps, and life-saving medicines for impoverished children, elderly citizens, and families.
+            </p>
+            <button class="btn btn-primary btn-sm" onclick="openInquiryModal()">Donate for Health & Meals</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-bottom:12px; color:var(--navy);">Official Company Bank & UPI Details for Direct Contribution</h3>
+          <div id="publicBankBox" style="background:#f8fafc; padding:16px; border-radius:10px; border:1px solid var(--border); font-size:14px;">
+            Loading official account details...
+          </div>
+          <p style="font-size:13px; color:var(--text-muted); margin-top:12px;">
+            Want an official donation acknowledgment or wish to join our volunteer drives? Click the <strong>Inquiry</strong> button at the bottom right or call <strong>+91 9142655452</strong>.
+          </p>
+        </div>
+      </section>
+    </div>
+
+    <!-- ABOUT US SECTION (With 1 to 16 Years Experience Counter & Motivating Joining Copy) -->
+    <div id="page-about" class="pub-page hidden">
+      <section class="pub-section">
+        <div class="section-header">
+          <h2>About Trustgain Services Private Limited</h2>
+          <p>"16 Years of Integrity, Community Service & Financial Empowerment for Every Indian Household."</p>
+        </div>
+
+        <div class="exp-banner" id="expBanner">
+          <div class="exp-counter-box">
+            <div class="exp-number" id="expCounterNum">1</div>
+            <div>
+              <div class="exp-label">Years of Experience</div>
+              <div style="font-size:13px; color:#cbd5e1;">In Household Supply Chain, Social Welfare & Ethical Direct Selling</div>
+            </div>
+          </div>
+          <div style="max-width:480px; font-size:14px; color:#e2e8f0;">
+            For 16 trusted years, Trustgain Services Private Limited has stood beside Indian families—combining everyday household ration essentials with a transparent, mathematically sound 2×20 spillover matrix opportunity.
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-bottom:24px;">
+          <div class="card">
+            <img src="/assets/real_volunteer_bags.jpg" alt="Why Join Trustgain Services" class="card-img" />
+            <span class="slogan-pill">"Turn Your Monthly Kitchen Expense Into Lifetime Income"</span>
+            <h3 style="color:var(--navy); margin-bottom:10px;">Why Thousands of Families Are Joining Trustgain Services</h3>
+            <p style="font-size:14px; color:var(--text-muted); margin-bottom:14px;">
+              Every household buys monthly groceries anyway. At Trustgain Services, your ₹950 monthly ration kit gives you quality kitchen essentials, rewards 11 consecutive months with the <strong>12th month's ration kit FREE</strong>, and unlocks 20 levels of spillover matrix income when you refer just 2 friends!
+            </p>
+            <button class="btn btn-primary" onclick="showPublicPage('register')">Start Your Journey — Register Free</button>
+          </div>
+
+          <div class="card">
+            <img src="/assets/real_ration_crate.jpg" alt="Ethical & Transparent System" class="card-img" />
+            <span class="slogan-pill">"100% Product-Backed, Zero-Loss Event Architecture"</span>
+            <h3 style="color:var(--navy); margin-bottom:10px;">Our Vision, Compliance & Social Commitment</h3>
+            <p style="font-size:14px; color:var(--text-muted); margin-bottom:14px;">
+              We operate strictly on real Business Volume (450 BV per ₹950 kit) with automated daily rank capping (up to ₹25,000/day), full KYC verification, and dedicated community funds for food distribution, children's education, and medical relief camps.
+            </p>
+            <button class="btn btn-gold" onclick="showPublicPage('register')">Create Your Member ID Today</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- BLOG SECTION (Real Photos of Children's Education, Food Distribution to Poor People & Medical Help) -->
+    <div id="page-blog" class="pub-page hidden">
+      <section class="pub-section">
+        <div class="section-header">
+          <h2>Trustgain Impact Stories, News & Community Blog</h2>
+          <p>Read how Trustgain Services is transforming lives through children's education, hunger relief, and community health support.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <img src="/assets/real_edu_children.jpg" alt="Children's Education Support" class="card-img" />
+            <span style="font-size:12px; color:var(--emerald); font-weight:700;">CHILDREN'S EDUCATION INITIATIVE</span>
+            <h3 style="margin:8px 0; color:var(--navy);">Empowering Underprivileged Children Through School Kits & Scholarships</h3>
+            <p style="font-size:14px; color:var(--text-muted);">
+              Education is the strongest weapon against poverty. Trustgain Services regularly organizes school kit distribution drives—providing bags, textbooks, notebooks, and tuition assistance so rural and underprivileged children can dream big and build bright careers.
+            </p>
+          </div>
+
+          <div class="card">
+            <img src="/assets/real_food_elders.jpg" alt="Food Distribution to Poor People" class="card-img" />
+            <span style="font-size:12px; color:var(--gold); font-weight:700;">HUNGER RELIEF & FOOD SUPPORT</span>
+            <h3 style="margin:8px 0; color:var(--navy);">Distributing Nutritious Meals & Ration Kits to Poor Families</h3>
+            <p style="font-size:14px; color:var(--text-muted);">
+              Through our Annapurna Food Support program, Trustgain Services serves freshly cooked meals and delivers monthly ration kits—rice, pulses, cooking oil, and wheat flour—directly to impoverished households, elderly citizens, and daily-wage families across India.
+            </p>
+          </div>
+
+          <div class="card">
+            <img src="/assets/real_volunteer_bags.jpg" alt="Community Care and Medical Help" class="card-img" />
+            <span style="font-size:12px; color:var(--navy); font-weight:700;">MEDICAL & COMMUNITY HEALTH SUPPORT</span>
+            <h3 style="margin:8px 0; color:var(--navy);">Bringing Free Medical Checkups, Medicines & Care to Villages</h3>
+            <p style="font-size:14px; color:var(--text-muted);">
+              Access to timely healthcare saves lives. Our Swasthya Raksha medical camps and volunteer teams bring qualified doctors, free health screenings, maternal nutrition support, and essential medicines directly to underserved communities where families need care the most.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- CONTACT US SECTION -->
+    <div id="page-contact" class="pub-page hidden">
+      <section class="pub-section">
+        <div class="section-header">
+          <h2>Contact Trustgain Services</h2>
+          <p>We are here to assist members, donors, and business partners across India.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3 style="color:var(--navy); margin-bottom:14px;">Corporate Head Office & Support</h3>
+            <p style="font-size:15px; margin-bottom:10px;"><strong>Company:</strong> TRUSTGAIN SERVICES PRIVATE LIMITED</p>
+            <p style="font-size:15px; margin-bottom:10px;"><strong>Address:</strong> 2nd Floor, Hi Vibes Building, Near Pahal SUM Campus II, Bhubaneswar, Odisha, India</p>
+            <p style="font-size:15px; margin-bottom:10px;"><strong>Contact Number:</strong> <a href="tel:9142655452" style="color:var(--emerald); font-weight:700;">+91 9142655452</a></p>
+            <p style="font-size:15px; margin-bottom:16px;"><strong>Official Gmail:</strong> <a href="mailto:girishchandramandal756@gmail.com" style="color:var(--emerald); font-weight:700;">girishchandramandal756@gmail.com</a></p>
+            <button class="btn btn-gold" onclick="openInquiryModal()">Open Quick Inquiry Form</button>
+          </div>
+          <div class="card">
+            <h3 style="color:var(--navy); margin-bottom:12px;">Send Us a Direct Message</h3>
+            <form onsubmit="submitInquiryForm(event, 'contact')">
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Full Name *</label>
+                  <input type="text" id="c_name" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label>10-Digit Mobile No *</label>
+                  <input type="tel" id="c_mobile" class="form-control" maxlength="10" pattern="[6-9][0-9]{9}" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Gmail ID *</label>
+                  <input type="email" id="c_email" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label>City & State</label>
+                  <input type="text" id="c_city" class="form-control" placeholder="e.g. Bhubaneswar, Odisha" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Inquiry Details *</label>
+                <textarea id="c_msg" class="form-control" rows="3" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%;">Submit Inquiry</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- REGISTRATION PAGE -->
+    <div id="page-register" class="pub-page hidden">
+      <section class="pub-section" style="max-width:740px;">
+        <div class="card">
+          <div style="text-align:center; margin-bottom:20px;">
+            <img src="/assets/logo.jpeg" alt="Logo" style="width:68px; height:68px; border-radius:12px; object-fit:contain; margin-bottom:8px;" />
+            <h2 style="color:var(--navy);">New Associate Registration</h2>
+            <p style="font-size:13px; color:var(--text-muted);">Create your free Trustgain Services account and get your Auto-Generated Member ID & Login Password.</p>
+          </div>
+
+          <div id="regAlert"></div>
+
+          <form id="registrationForm" onsubmit="submitRegistration(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Referral ID (Sponsor Member ID — Optional)</label>
+                <input type="text" id="reg_referralId" class="form-control" placeholder="Enter Sponsor ID if referred" />
+              </div>
+              <div class="form-group">
+                <label>Enter Full Legal Name *</label>
+                <input type="text" id="reg_fullName" class="form-control" placeholder="As per PAN / Aadhaar" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Email / Gmail ID *</label>
+                <input type="email" id="reg_email" class="form-control" placeholder="example@gmail.com" required />
+              </div>
+              <div class="form-group">
+                <label>Mobile No (10 Digits Only) *</label>
+                <input type="tel" id="reg_mobile" class="form-control" maxlength="10" pattern="[6-9][0-9]{9}" placeholder="10-digit Indian mobile number" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Select State *</label>
+                <select id="reg_state" class="form-control" onchange="populateCities('reg_state', 'reg_city')" required>
+                  <option value="">-- Select State --</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Select City *</label>
+                <select id="reg_city" class="form-control" required>
+                  <option value="">-- Select State First --</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Enter Complete Manual Address *</label>
+              <textarea id="reg_address" class="form-control" rows="2" placeholder="House/Flat No, Street, Landmark, Pin Code" required></textarea>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Create New Password *</label>
+                <input type="password" id="reg_password" class="form-control" minlength="6" placeholder="Minimum 6 characters" required />
+              </div>
+              <div class="form-group">
+                <label>Confirm Password *</label>
+                <input type="password" id="reg_confirmPassword" class="form-control" minlength="6" placeholder="Re-enter password" required />
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%; padding:12px; font-size:15px;">Submit & Generate Member ID</button>
+          </form>
+
+          <div style="text-align:center; margin-top:16px; font-size:13px;">
+            Already a member or have an account? <a onclick="openLoginModal()" style="color:var(--emerald); font-weight:700; cursor:pointer; text-decoration:underline;">Login here</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- MOTIVATIONAL CHARITY VIDEO SHOWCASE -->
+    <section class="video-showcase">
+      <span class="hero-tag">OUR WORK IN ACTION</span>
+      <h2>Watch How Your Contribution Changes Lives</h2>
+      <p style="color:#cbd5e1; max-width:650px; margin:8px auto 0; font-size:14px;">
+        Real glimpses of Trustgain Services ration distribution, children's education support, and community empowerment drives.
+      </p>
+      <div class="video-frame">
+        <canvas id="motivationalCanvas" width="820" height="340"></canvas>
+      </div>
+    </section>
+
+    <!-- PUBLIC FOOTER -->
+    <footer class="pub-footer">
+      <div class="footer-grid">
+        <div>
+          <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px;">
+            <img src="/assets/logo.jpeg" alt="Logo" style="width:42px; height:42px; border-radius:8px; object-fit:contain;" />
+            <strong style="color:#fff; font-size:16px;">TRUSTGAIN SERVICES</strong>
+          </div>
+          <p style="font-size:13px; color:#94a3b8;">
+            TRUSTGAIN SERVICES PRIVATE LIMITED — Empowering households across India with monthly ration security, children's education & health charity, and transparent direct-selling rewards.
+          </p>
+        </div>
+        <div>
+          <h4>Our Services</h4>
+          <ul>
+            <li><a onclick="showPublicPage('donation')">Give Donation</a></li>
+            <li><a onclick="showPublicPage('donation')">Education Support</a></li>
+            <li><a onclick="showPublicPage('donation')">Food & Ration Support</a></li>
+            <li><a onclick="showPublicPage('donation')">Health Support</a></li>
+            <li><a onclick="showPublicPage('event')">Our Campaign</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a onclick="showPublicPage('home')">Home</a></li>
+            <li><a onclick="showPublicPage('about')">About Us (16 Years)</a></li>
+            <li><a onclick="showPublicPage('blog')">Blog & Updates</a></li>
+            <li><a onclick="openLoginModal()">Member Login</a></li>
+            <li><a onclick="showPublicPage('register')">Free Registration</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Details</h4>
+          <ul>
+            <li>Phone: +91 9142655452</li>
+            <li>Gmail: girishchandramandal756@gmail.com</li>
+            <li>HQ: Bhubaneswar, Odisha, India</li>
+          </ul>
+          <button class="btn btn-gold btn-sm" style="margin-top:8px;" onclick="openInquiryModal()">Send Inquiry</button>
+        </div>
+      </div>
+      <div style="text-align:center; padding-top:20px; border-top:1px solid #1e293b; font-size:12px; color:#64748b;">
+        © 2026 TRUSTGAIN SERVICES PRIVATE LIMITED. All Rights Reserved. Protected by Enterprise Security Wall.
+      </div>
+    </footer>
+
+    <button class="floating-inquiry-btn" onclick="openInquiryModal()">💬 Inquiry</button>
+  </div>
+
+  <!-- USER LOGIN POPUP MODAL -->
+  <div id="loginModal" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('loginModal')">&times;</button>
+      <div style="text-align:center; margin-bottom:18px;">
+        <img src="/assets/logo.jpeg" alt="Trustgain Logo" style="width:72px; height:72px; border-radius:14px; object-fit:contain; border:2px solid var(--gold-light); margin-bottom:8px;" />
+        <h3 style="color:var(--navy); letter-spacing:0.5px;">TRUSTGAIN SERVICES</h3>
+        <p style="font-size:12px; color:var(--text-muted);">Member Panel Secure Login</p>
+      </div>
+      <div id="loginAlert"></div>
+      <form onsubmit="submitUserLogin(event)">
+        <div class="form-group">
+          <label>Member ID *</label>
+          <input type="text" id="login_memberId" class="form-control" placeholder="Enter your Member ID" required />
+        </div>
+        <div class="form-group">
+          <label>Password *</label>
+          <input type="password" id="login_password" class="form-control" placeholder="Enter your password" required />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%; padding:11px;">Login to User Panel</button>
+      </form>
+      <div style="text-align:center; margin-top:14px;">
+        <a onclick="closeModal('loginModal'); showPublicPage('register');" style="font-size:12px; color:var(--emerald); cursor:pointer; text-transform:lowercase;">
+          don't have an account? create account
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- PUBLIC INQUIRY POPUP MODAL -->
+  <div id="inquiryModal" class="modal-backdrop hidden">
+    <div class="modal-box" style="max-width:540px;">
+      <button class="modal-close" onclick="closeModal('inquiryModal')">&times;</button>
+      <h3 style="color:var(--navy); margin-bottom:4px;">Customer & Public Inquiry</h3>
+      <p style="font-size:12px; color:var(--text-muted); margin-bottom:14px;">Submit your query and Trustgain Services will contact you shortly.</p>
+      <div id="inqAlert"></div>
+      <form onsubmit="submitInquiryForm(event, 'modal')">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name *</label>
+            <input type="text" id="m_name" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label>10-Digit Valid Mobile No *</label>
+            <input type="tel" id="m_mobile" class="form-control" maxlength="10" pattern="[6-9][0-9]{9}" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Gmail ID *</label>
+            <input type="email" id="m_email" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label>State</label>
+            <select id="m_state" class="form-control" onchange="populateCities('m_state', 'm_city')">
+              <option value="">-- Select State --</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>City</label>
+            <select id="m_city" class="form-control">
+              <option value="">-- Select City --</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Address</label>
+            <input type="text" id="m_address" class="form-control" placeholder="Area / Street" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Inquiry Detail *</label>
+          <textarea id="m_msg" class="form-control" rows="3" placeholder="Write your inquiry in detail..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Submit Inquiry</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- VIEW 2: USER MEMBER PANEL -->
+  <div id="userPanelView" class="panel-layout hidden">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <img src="/assets/logo.jpeg" alt="Logo" />
+        <div>
+          <div style="font-weight:800; font-size:15px;">TRUSTGAIN</div>
+          <div style="font-size:11px; color:var(--gold-light);">MEMBER PANEL</div>
+        </div>
+      </div>
+      <div class="sidebar-menu">
+        <button class="menu-item active" onclick="showUserTab('u-dashboard', this)">Dashboard</button>
+
+        <button class="menu-item" onclick="toggleSubmenu('u-acc-sub')">Account Setting ▾</button>
+        <div class="submenu" id="u-acc-sub">
+          <button onclick="showUserTab('u-profile', this)">Update Profile</button>
+          <button onclick="showUserTab('u-password', this)">Change Password</button>
+          <button onclick="userLogout()">Logout</button>
+        </div>
+
+        <button class="menu-item" onclick="showUserTab('u-kyc', this)">KYC Section</button>
+        <button class="menu-item" onclick="showUserTab('u-income', this)">Income & Team</button>
+        <button class="menu-item" onclick="showUserTab('u-activation', this)">Activation</button>
+
+        <button class="menu-item" onclick="toggleSubmenu('u-pin-sub')">Pin Request ▾</button>
+        <div class="submenu" id="u-pin-sub">
+          <button onclick="showUserTab('u-pin-req', this)">E-Pin Request</button>
+          <button onclick="showUserTab('u-pin-hist', this)">E-Pin Request History</button>
+          <button onclick="showUserTab('u-pin-used', this)">Used E-Pin</button>
+        </div>
+
+        <button class="menu-item" onclick="toggleSubmenu('u-pay-sub')">Payout History ▾</button>
+        <div class="submenu" id="u-pay-sub">
+          <button onclick="showUserTab('u-withdraw', this)">Withdrawal Option</button>
+          <button onclick="showUserTab('u-payout-hist', this)">Payout History</button>
+        </div>
+
+        <button class="menu-item" id="uRationMenuBtn" onclick="showUserTab('u-ration', this)">Monthly Ration Facility</button>
+        <button class="menu-item" onclick="showUserTab('u-support', this)">Support</button>
+        <button class="menu-item" style="color:#fca5a5;" onclick="userLogout()">Logout</button>
+      </div>
+    </aside>
+
+    <main class="panel-main">
+      <div class="panel-topbar">
+        <div class="user-meta-bar" id="userTopMeta"></div>
+        <div style="display:flex; gap:8px;">
+          <button class="btn btn-sm btn-outline" onclick="showUserTab('u-profile')">Edit Profile</button>
+          <button class="btn btn-sm btn-navy" onclick="showUserTab('u-password')">Account Setting</button>
+        </div>
+      </div>
+
+      <div class="panel-content">
+        <div id="userMotivationalModal" class="modal-backdrop hidden">
+          <div class="modal-box" style="text-align:center;">
+            <img src="/assets/logo.jpeg" style="width:64px; height:64px; border-radius:12px; object-fit:contain; margin-bottom:8px;" />
+            <h3 id="motTitle" style="color:var(--navy); margin-bottom:8px;"></h3>
+            <p id="motBody" style="font-size:14px; color:var(--text-dark); margin-bottom:18px;"></p>
+            <button id="motCloseBtn" class="btn btn-primary" disabled>Please wait 3s...</button>
+          </div>
+        </div>
+
+        <div id="userPersonalAlerts"></div>
+
+        <!-- USER TAB 1: DASHBOARD -->
+        <div id="u-dashboard" class="user-tab">
+          <div class="card" style="margin-bottom:20px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px;">
+            <div style="display:flex; align-items:center; gap:16px;">
+              <img id="uDashPhoto" src="/assets/logo.jpeg" style="width:72px; height:72px; border-radius:50%; object-fit:cover; border:3px solid var(--emerald);" />
+              <div>
+                <h2 id="uDashName" style="color:var(--navy); font-size:22px;">Member Name</h2>
+                <div style="font-size:13px; color:var(--text-muted);">
+                  Rank: <strong id="uDashRank">Starter</strong> | Status: <span id="uDashStatusBadge"></span>
+                </div>
+              </div>
+            </div>
+            <div style="background:#f8fafc; padding:12px 16px; border-radius:10px; border:1px solid var(--border); max-width:440px; width:100%;">
+              <div style="font-size:12px; font-weight:700; color:var(--navy); margin-bottom:6px;">Your Referral Link (Share to Grow Team)</div>
+              <div style="display:flex; gap:6px;">
+                <input type="text" id="uRefLinkInput" class="form-control" readonly style="font-size:12px; padding:6px 10px;" />
+                <button class="btn btn-sm btn-primary" onclick="copyRefLink()">Copy</button>
+                <button class="btn btn-sm btn-gold" onclick="shareWhatsApp()">Share</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-card" onclick="showUserTab('u-income')">
+              <div class="kpi-label">My Direct</div>
+              <div class="kpi-val" id="kpiDirect">0</div>
+            </div>
+            <div class="kpi-card navy" onclick="showUserTab('u-income')">
+              <div class="kpi-label">My Team</div>
+              <div class="kpi-val" id="kpiTeam">0</div>
+            </div>
+            <div class="kpi-card gold" onclick="showUserTab('u-pin-used')">
+              <div class="kpi-label">Unused E-Pin / Used</div>
+              <div class="kpi-val" id="kpiEpins">0 / 0</div>
+            </div>
+            <div class="kpi-card" onclick="showUserTab('u-withdraw')">
+              <div class="kpi-label">Income Wallet</div>
+              <div class="kpi-val" id="kpiWallet">₹0</div>
+            </div>
+            <div class="kpi-card gold" onclick="showUserTab('u-income')">
+              <div class="kpi-label">Total Income</div>
+              <div class="kpi-val" id="kpiTotalIncome">₹0</div>
+            </div>
+            <div class="kpi-card navy" onclick="showUserTab('u-payout-hist')">
+              <div class="kpi-label">Pending Withdrawal</div>
+              <div class="kpi-val" id="kpiPendingWdr">₹0</div>
+            </div>
+            <div class="kpi-card" onclick="showUserTab('u-payout-hist')">
+              <div class="kpi-label">Total Withdrawal</div>
+              <div class="kpi-val" id="kpiTotalWdr">₹0</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- USER TAB 2: UPDATE PROFILE -->
+        <div id="u-profile" class="user-tab hidden">
+          <div class="card">
+            <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; background:#f8fafc; padding:14px; border-radius:10px; margin-bottom:20px; border:1px solid var(--border);">
+              <div>
+                <span style="font-size:12px; color:var(--text-muted);">Activation Date & Time</span>
+                <div id="profActDate" style="font-weight:700; color:var(--navy);">Not Activated Yet</div>
+              </div>
+              <div style="text-align:right;">
+                <span style="font-size:12px; color:var(--text-muted);">Chosen Package & Investment (Locked)</span>
+                <div id="profPkgLocked" style="font-weight:700; color:var(--emerald);">None (₹0)</div>
+              </div>
+            </div>
+
+            <div id="profAlert"></div>
+            <form onsubmit="submitProfileUpdate(event)">
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Full Name *</label>
+                  <input type="text" id="up_fullName" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label>Email / Gmail *</label>
+                  <input type="email" id="up_email" class="form-control" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Mobile No (10 Digits) *</label>
+                  <input type="tel" id="up_mobile" class="form-control" maxlength="10" required />
+                </div>
+                <div class="form-group">
+                  <label>Country (Fixed)</label>
+                  <input type="text" class="form-control" value="India" readonly style="background:#f1f5f9;" />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>State *</label>
+                  <select id="up_state" class="form-control" onchange="populateCities('up_state', 'up_city')"></select>
+                </div>
+                <div class="form-group">
+                  <label>City *</label>
+                  <select id="up_city" class="form-control"></select>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Zip / Pin Code</label>
+                  <input type="text" id="up_zip" class="form-control" maxlength="6" />
+                </div>
+                <div class="form-group">
+                  <label>Profile Photo (Max Size 200KB)</label>
+                  <input type="file" id="up_photo" class="form-control" accept="image/jpeg,image/png,image/webp" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Complete Address *</label>
+                <textarea id="up_address" class="form-control" rows="2" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Update Profile</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- USER TAB 3: CHANGE PASSWORD -->
+        <div id="u-password" class="user-tab hidden">
+          <div class="card" style="max-width:520px;">
+            <h3 style="color:var(--navy); margin-bottom:14px;">Change Account Password</h3>
+            <div id="passAlert"></div>
+            <form onsubmit="submitPasswordChange(event)">
+              <div class="form-group">
+                <label>Old Password *</label>
+                <input type="password" id="cp_old" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label>New Password *</label>
+                <input type="password" id="cp_new" class="form-control" minlength="6" required />
+              </div>
+              <div class="form-group">
+                <label>Confirm Password *</label>
+                <input type="password" id="cp_confirm" class="form-control" minlength="6" required />
+              </div>
+              <button type="submit" class="btn btn-primary">Update Password</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- USER TAB 4: KYC & BANK DETAILS -->
+        <div id="u-kyc" class="user-tab hidden">
+          <div class="card" style="margin-bottom:20px;">
+            <h3 style="color:var(--navy); margin-bottom:14px;">Update Bank Detail / KYC Process</h3>
+            <div id="kycAlert"></div>
+            <form onsubmit="submitKycForm(event)">
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Bank Name *</label>
+                  <input type="text" id="kyc_bankName" class="form-control" placeholder="e.g. State Bank of India" required />
+                </div>
+                <div class="form-group">
+                  <label>Bank Branch *</label>
+                  <input type="text" id="kyc_bankBranch" class="form-control" placeholder="e.g. Pahal Bhubaneswar" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Account Number *</label>
+                  <input type="text" id="kyc_accNum" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label>IFSC Code *</label>
+                  <input type="text" id="kyc_ifsc" class="form-control" placeholder="e.g. SBIN0004412" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Account Holder Name *</label>
+                  <input type="text" id="kyc_holder" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label>PAN Number *</label>
+                  <input type="text" id="kyc_pan" class="form-control" maxlength="10" placeholder="ABCDE1234F" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Aadhaar Number (12 Digits) *</label>
+                <input type="text" id="kyc_aadhaar" class="form-control" maxlength="12" pattern="[0-9]{12}" required />
+              </div>
+              <button type="submit" class="btn btn-primary">Submit KYC & Update</button>
+            </form>
+          </div>
+
+          <div class="card">
+            <h4 style="color:var(--navy); margin-bottom:10px;">KYC Update Audit History (Permanent Record)</h4>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Rev #</th><th>Bank & Branch</th><th>Account No / IFSC</th><th>Holder Name</th><th>PAN / Aadhaar</th><th>Status</th><th>Submitted Date</th></tr>
+                </thead>
+                <tbody id="userKycHistoryBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- USER TAB 5: INCOME & TEAM -->
+        <div id="u-income" class="user-tab hidden">
+          <div class="card" style="margin-bottom:20px;">
+            <h3 style="color:var(--navy); margin-bottom:12px;">Complete Income Ledger</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Date</th><th>Income Type</th><th>From Member</th><th>Level</th><th>Amount (₹)</th></tr></thead>
+                <tbody id="userIncomeBody"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="card">
+              <h4 style="color:var(--navy); margin-bottom:10px;">My Direct Referrals</h4>
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>Member ID</th><th>Name</th><th>Status</th><th>Package</th></tr></thead>
+                  <tbody id="userDirectsBody"></tbody>
+                </table>
+              </div>
+            </div>
+            <div class="card">
+              <h4 style="color:var(--navy); margin-bottom:10px;">My Full 2×20 Downline Team</h4>
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>Member ID</th><th>Name</th><th>Leg</th><th>Status</th></tr></thead>
+                  <tbody id="userTeamBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- USER TAB 6: ACTIVATION & TOPUP HISTORY -->
+        <div id="u-activation" class="user-tab hidden">
+          <div class="card">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:16px;">
+              <div>
+                <h3 style="color:var(--navy);">Activation & Top-Up History</h3>
+                <p style="font-size:13px; color:var(--text-muted);">Your ID remains active across levels and requires Top-Up upon reaching Level 5, Level 10, and Level 15 milestones.</p>
+              </div>
+              <button class="btn btn-gold" onclick="showUserTab('u-pin-req')">Top-Up / Activate Plan Now</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>ID</th><th>Type</th><th>Package Name</th><th>Amount (₹)</th><th>Activated On</th><th>Valid Until</th></tr></thead>
+                <tbody id="userActivationBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- USER TAB 7: E-PIN REQUEST -->
+        <div id="u-pin-req" class="user-tab hidden">
+          <div class="grid-2">
+            <div class="card">
+              <h3 style="color:var(--navy); margin-bottom:12px;">Request E-Pin & Activate ID</h3>
+              <div id="epinAlert"></div>
+              <form onsubmit="submitEpinRequest(event)">
+                <div class="form-group">
+                  <label>No. of E-Pin Required *</label>
+                  <input type="number" id="ep_qty" class="form-control" value="1" min="1" onchange="recalcEpinTotal()" required />
+                  <small id="epQtyHint" style="color:var(--text-muted); font-size:11px;">Fixed to 1 for first-time ID activation.</small>
+                </div>
+                <div class="form-group">
+                  <label>Select Package *</label>
+                  <select id="ep_pkg" class="form-control" onchange="recalcEpinTotal()" required></select>
+                </div>
+                <div class="form-group">
+                  <label>Total Cost (₹) — Auto-Calculated</label>
+                  <input type="text" id="ep_totalCost" class="form-control" readonly style="background:#f1f5f9; font-weight:700;" />
+                </div>
+                <div class="form-group">
+                  <label>Mode of Payment (MOP) *</label>
+                  <select id="ep_mop" class="form-control" required>
+                    <option value="">-- Select Payment Method --</option>
+                    <option value="Google Pay">Google Pay</option>
+                    <option value="PhonePe">PhonePe</option>
+                    <option value="Paytm">Paytm</option>
+                    <option value="Bank Transfer (IMPS/NEFT)">Bank Transfer (IMPS/NEFT)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label>UTR / Transaction Number *</label>
+                  <input type="text" id="ep_txn" class="form-control" placeholder="Enter 12-digit UTR / Ref No" required />
+                </div>
+                <div class="form-group">
+                  <label>Upload Payment Screenshot *</label>
+                  <input type="file" id="ep_file" class="form-control" accept="image/jpeg,image/png,image/webp" required />
+                </div>
+                <div class="form-group">
+                  <label>Remark</label>
+                  <input type="text" id="ep_remark" class="form-control" placeholder="Optional note for Admin" />
+                </div>
+                <div style="display:grid; gap:10px;">
+                  <button type="submit" class="btn btn-primary" style="width:100%;">Submit Manual QR / Bank Payment Proof</button>
+                  <button type="button" class="btn btn-gold" style="width:100%;" onclick="startOnlineUpiCheckout()">Pay Instantly via PhonePe / GPay / Paytm (UPI Gateway)</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="card" style="text-align:center;">
+              <h3 style="color:var(--navy); margin-bottom:8px;">Scan QR Code or Pay to Company Bank</h3>
+              <p style="font-size:13px; color:var(--text-muted); margin-bottom:14px;">
+                Pay exact <strong>Total Cost</strong> shown on the left using Google Pay, PhonePe, Paytm, or Bank Transfer.
+              </p>
+              <img id="userPayQrImg" src="/assets/logo.jpeg" alt="Payment QR" style="width:210px; height:210px; object-fit:contain; border:2px solid var(--emerald); border-radius:12px; padding:8px; margin-bottom:14px;" />
+              <div id="userPayBankDetails" style="text-align:left; background:#f8fafc; padding:14px; border-radius:10px; border:1px solid var(--border); font-size:13px;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- USER TAB 8: E-PIN REQUEST HISTORY -->
+        <div id="u-pin-hist" class="user-tab hidden">
+          <div class="card">
+            <h3 style="color:var(--navy); margin-bottom:12px;">E-Pin Request History</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Date</th><th>Package</th><th>Qty / Total</th><th>MOP / Txn No</th><th>Proof</th><th>Status</th></tr></thead>
+                <tbody id="userEpinHistBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- USER TAB 9: USED E-PIN -->
+        <div id="u-pin-used" class="user-tab hidden">
+          <div class="card">
+            <h3 style="color:var(--navy); margin-bottom:12px;">Used E-Pins Record</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>E-Pin Code</th><th>Package</th><th>Value (₹)</th><th>Used Date</th></tr></thead>
+                <tbody id="userUsedEpinBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- USER TAB 10: WITHDRAWAL OPTION -->
+        <div id="u-withdraw" class="user-tab hidden">
+          <div class="card" style="max-width:560px;">
+            <h3 style="color:var(--navy); margin-bottom:6px;">Request Bank Withdrawal</h3>
+            <p style="font-size:13px; color:var(--text-muted); margin-bottom:16px;">
+              Available Income Wallet Balance: <strong id="wdrAvailBal" style="color:var(--emerald); font-size:16px;">₹0</strong>
+            </p>
+            <div id="wdrAlert"></div>
+            <form onsubmit="submitWithdrawal(event)">
+              <div class="form-group">
+                <label>Enter Amount to Withdraw (₹) *</label>
+                <input type="number" id="wdr_amount" class="form-control" min="100" step="1" oninput="calcNetPayout()" required />
+                <small id="wdrLimitsText" style="color:var(--text-muted); font-size:12px;"></small>
+              </div>
+              <div style="background:#f8fafc; padding:14px; border-radius:10px; border:1px solid var(--border); margin-bottom:16px; font-size:14px;">
+                <div style="display:flex; justify-content:space-between; margin-bottom:6px;">
+                  <span>Deduction (<span id="wdrDedPct">10</span>%):</span>
+                  <strong id="wdrDedAmt" style="color:var(--danger);">- ₹0.00</strong>
+                </div>
+                <div style="display:flex; justify-content:space-between; font-size:16px; border-top:1px solid var(--border); padding-top:8px;">
+                  <span>Net Payout to Bank Account:</span>
+                  <strong id="wdrNetAmt" style="color:var(--emerald);">₹0.00</strong>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%;">Submit Withdrawal Request</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- USER TAB 11: PAYOUT HISTORY -->
+        <div id="u-payout-hist" class="user-tab hidden">
+          <div class="card">
+            <h3 style="color:var(--navy); margin-bottom:12px;">Withdrawal & Payout History</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Date</th><th>Requested (₹)</th><th>Flushed (₹)</th><th>Deduction (₹)</th><th>Net Payout (₹)</th><th>Status</th></tr></thead>
+                <tbody id="userPayoutHistBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- USER TAB 12: MONTHLY RATION FACILITY -->
+        <div id="u-ration" class="user-tab hidden">
+          <div class="card">
+            <h3 style="color:var(--navy); margin-bottom:10px;">Monthly Ration Facility (11-Month Loyalty Pass)</h3>
+            <div id="userRationBox"></div>
+          </div>
+        </div>
+
+        <!-- USER TAB 13: SUPPORT -->
+        <div id="u-support" class="user-tab hidden">
+          <div class="card" style="text-align:center; max-width:600px;">
+            <img src="/assets/logo.jpeg" style="width:88px; height:88px; border-radius:14px; object-fit:contain; margin-bottom:12px;" />
+            <h2 style="color:var(--navy);">TRUSTGAIN SERVICES PRIVATE LIMITED</h2>
+            <p style="color:var(--text-muted); margin:8px 0 18px;">Dedicated Associate Helpdesk & Ration Dispatch Support</p>
+            <div style="background:#f8fafc; padding:18px; border-radius:12px; border:1px solid var(--border); text-align:left; font-size:15px;">
+              <p style="margin-bottom:8px;"><strong>Helpline Phone:</strong> +91 9142655452</p>
+              <p style="margin-bottom:8px;"><strong>Support Gmail:</strong> girishchandramandal756@gmail.com</p>
+              <p><strong>Office Address:</strong> 2nd Floor, Hi Vibes Building, Near Pahal SUM Campus II, Bhubaneswar, Odisha</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://sdk.cashfree.com/js/v3/cashfree.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

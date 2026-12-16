@@ -1,0 +1,63 @@
+{
+  "admin": {
+    "adminId": "ADMIN01",
+    "username": "Trustgain Admin",
+    "email": "girishchandramandal756@gmail.com",
+    "passwordHash": "$2a$10$AJMEB/WlZ3uAM9W5i/hxNeFY53OIQXpGk8Px6gqJRr8fjVpSh9yXC"
+  },
+  "settings": {
+    "minWithdraw": 100,
+    "maxWithdraw": 25000,
+    "deductionPercent": 10,
+    "directsRequiredForWithdraw": 2,
+    "companyReservePool": 0,
+    "totalTurnover": 0,
+    "todayTurnover": 0,
+    "todayDate": "2026-12-16"
+  },
+  "companyBank": {
+    "bankName": "State Bank of India (SBI)",
+    "accountNumber": "39847261509",
+    "ifscCode": "SBIN0004412",
+    "accountHolderName": "TRUSTGAIN SERVICES PRIVATE LIMITED",
+    "upiId": "trustgainservices@sbi",
+    "qrImage": "/assets/logo.jpeg",
+    "updatedAt": "2026-12-16T10:51:06.175Z"
+  },
+  "packages": [
+    {
+      "id": "PKG_JOIN_950",
+      "name": "Joining Package - Monthly Ration Kit (450 BV)",
+      "type": "joining",
+      "cost": 950,
+      "bv": 450,
+      "description": "Annapurna Complete Kit or Standard Pulses & Oil Kit + 2x20 Matrix Entry",
+      "active": true
+    },
+    {
+      "id": "PKG_TOPUP_1500",
+      "name": "Top-Up Package - Premium Ration & Rank Booster",
+      "type": "topup",
+      "cost": 1500,
+      "bv": 700,
+      "description": "Renewal & High-Cap Rank Top-Up Package (Unlocks after first activation)",
+      "active": true
+    }
+  ],
+  "users": [],
+  "kycRequests": [],
+  "epinRequests": [],
+  "usedEpinsHistory": [],
+  "activationHistory": [],
+  "incomeLedger": [],
+  "withdrawals": [],
+  "inquiries": [],
+  "globalNotifications": [
+    {
+      "id": "NOTIF-1",
+      "title": "Welcome to Trustgain Services Private Limited!",
+      "message": "16 Years of Trusted Community Growth & Ration Security. Complete your KYC and activate your ID to start earning across 20 Matrix Levels.",
+      "createdAt": "2026-12-16T10:51:06.175Z"
+    }
+  ]
+}

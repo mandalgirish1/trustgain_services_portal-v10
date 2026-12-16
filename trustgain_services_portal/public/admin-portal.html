@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TRUSTGAIN SERVICES | Master Admin Control Portal</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+  <!-- ADMIN LOGIN SCREEN (Dedicated Admin Portal Only) -->
+  <div id="adminLoginScreen" class="admin-auth-screen">
+    <div class="admin-auth-card">
+      <div style="text-align:center; margin-bottom:20px;">
+        <img src="/assets/logo.jpeg" alt="Trustgain Logo" style="width:82px; height:82px; border-radius:14px; object-fit:contain; border:2px solid var(--gold-light); margin-bottom:10px;" />
+        <h2 style="color:var(--navy); letter-spacing:0.5px;">TRUSTGAIN SERVICES</h2>
+        <p style="font-size:12px; font-weight:700; color:var(--gold); letter-spacing:1px;">MASTER ADMINISTRATION PORTAL</p>
+      </div>
+      <div id="adminLoginAlert"></div>
+      <form onsubmit="submitAdminLogin(event)">
+        <div class="form-group">
+          <label>Admin ID *</label>
+          <input type="text" id="admin_id" class="form-control" placeholder="Enter Admin ID" required />
+        </div>
+        <div class="form-group">
+          <label>Admin Password *</label>
+          <input type="password" id="admin_pass" class="form-control" placeholder="Enter Admin Password" required />
+        </div>
+        <button type="submit" class="btn btn-navy" style="width:100%; padding:12px; font-size:15px;">Secure Admin Login</button>
+      </form>
+      <div style="text-align:center; margin-top:16px; font-size:12px; color:var(--text-muted);">
+        Protected by Trustgain Enterprise Security Wall
+      </div>
+    </div>
+  </div>
+
+  <!-- ADMIN CONTROL PANEL WORKSPACE -->
+  <div id="adminPanelView" class="panel-layout hidden">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <img src="/assets/logo.jpeg" alt="Logo" />
+        <div>
+          <div style="font-weight:800; font-size:15px;">TRUSTGAIN</div>
+          <div style="font-size:11px; color:var(--gold-light);">ADMIN PANEL</div>
+        </div>
+      </div>
+      <div class="sidebar-menu">
+        <button class="menu-item active" onclick="showAdminTab('a-dashboard', this)">Dashboard</button>
+
+        <button class="menu-item" onclick="toggleSubmenu('a-assoc-sub')">Associate ▾</button>
+        <div class="submenu" id="a-assoc-sub">
+          <button onclick="showAdminAssoc('all', this)">All Associate</button>
+          <button onclick="showAdminAssoc('active', this)">Active Associate</button>
+          <button onclick="showAdminAssoc('inactive', this)">Inactive Associate</button>
+          <button onclick="showAdminAssoc('team', this)">My Team Tree</button>
+        </div>
+
+        <button class="menu-item" onclick="toggleSubmenu('a-kyc-sub')">KYC ▾</button>
+        <div class="submenu" id="a-kyc-sub">
+          <button onclick="showAdminKyc('Pending', this)">Pending KYC Request</button>
+          <button onclick="showAdminKyc('Accepted', this)">Accepted KYC Request</button>
+          <button onclick="showAdminKyc('Rejected', this)">Rejected KYC Request</button>
+        </div>
+
+        <button class="menu-item" onclick="showAdminTab('a-ration', this)">Monthly Ration</button>
+
+        <button class="menu-item" onclick="toggleSubmenu('a-epin-sub')">E-Pin Request ▾</button>
+        <div class="submenu" id="a-epin-sub">
+          <button onclick="showAdminEpin('Pending', this)">Pending Request</button>
+          <button onclick="showAdminEpin('Accepted', this)">Accepted Request</button>
+          <button onclick="showAdminEpin('Rejected', this)">Rejected Request</button>
+        </div>
+
+        <button class="menu-item" onclick="showAdminTab('a-gen-payout', this)">General Payout List</button>
+
+        <button class="menu-item" onclick="toggleSubmenu('a-wdr-sub')">Withdrawal Request ▾</button>
+        <div class="submenu" id="a-wdr-sub">
+          <button onclick="showAdminWdr('Processing', this)">Processing Request</button>
+          <button onclick="showAdminWdr('Accepted', this)">Accepted Request</button>
+          <button onclick="showAdminWdr('Rejected', this)">Rejected Request</button>
+        </div>
+
+        <button class="menu-item" onclick="toggleSubmenu('a-notif-sub')">Notification ▾</button>
+        <div class="submenu" id="a-notif-sub">
+          <button onclick="showAdminTab('a-add-notif', this)">Add Notification</button>
+          <button onclick="showAdminTab('a-add-qr', this)">Add QR & Bank</button>
+        </div>
+
+        <button class="menu-item" onclick="showAdminTab('a-packages', this)">Joining Package</button>
+        <button class="menu-item" onclick="showAdminTab('a-settings', this)">Admin Setting</button>
+        <button class="menu-item" onclick="showAdminTab('a-password', this)">Password</button>
+        <button class="menu-item" onclick="showAdminTab('a-inquiries', this)">Inquiry Detail</button>
+        <button class="menu-item" style="color:#fca5a5;" onclick="adminLogout()">Logout</button>
+      </div>
+    </aside>
+
+    <main class="panel-main">
+      <div class="panel-topbar">
+        <strong style="color:var(--navy); font-size:16px;">TRUSTGAIN SERVICES — MASTER ADMINISTRATION</strong>
+        <button class="btn btn-sm btn-danger" onclick="adminLogout()">Logout Admin</button>
+      </div>
+
+      <div class="panel-content">
+        <div id="adminGlobalAlert"></div>
+
+        <div id="a-dashboard" class="admin-tab">
+          <div class="kpi-grid" id="adminKpiGrid"></div>
+        </div>
+
+        <div id="a-associates" class="admin-tab hidden">
+          <div class="card">
+            <h3 id="adminAssocTitle" style="color:var(--navy); margin-bottom:12px;">All Associates</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Member ID</th><th>Name</th><th>Sponsor</th><th>Mobile</th><th>City/State</th><th>Status</th><th>Active Date</th><th>Directs/Team</th><th>Bank / KYC</th></tr>
+                </thead>
+                <tbody id="adminAssocBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div id="a-kyc" class="admin-tab hidden">
+          <div class="card">
+            <h3 id="adminKycTitle" style="color:var(--navy); margin-bottom:12px;">KYC Requests</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Member ID / Name</th><th>Mobile</th><th>Bank & Branch</th><th>A/C No & IFSC</th><th>Holder Name</th><th>PAN & Aadhaar</th><th>Status</th><th>Action</th></tr>
+                </thead>
+                <tbody id="adminKycBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div id="a-ration" class="admin-tab hidden">
+          <div class="card">
+            <h3 style="color:var(--navy); margin-bottom:6px;">Eligible Members for Monthly Ration Facility</h3>
+            <p style="font-size:13px; color:var(--text-muted); margin-bottom:14px;">
+              Members with Active ID and 2+ Direct Referrals qualify for 11-month automatic ration passcode generation.
+            </p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Member ID</th><th>Name</th><th>Mobile</th><th>Active Directs</th><th>Months Used</th><th>Current Monthly Passcode</th><th>Admin Action</th></tr>
+                </thead>
+                <tbody id="adminRationBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div id="a-epin" class="admin-tab hidden">
+          <div class="card">
+            <h3 id="adminEpinTitle" style="color:var(--navy); margin-bottom:12px;">E-Pin Payment Requests</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Date</th><th>Member</th><th>Package</th><th>Qty / Total</th><th>MOP / UTR</th><th>Screenshot</th><th>Status</th><th>Action</th></tr>
+                </thead>
+                <tbody id="adminEpinBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div id="a-gen-payout" class="admin-tab hidden">
+          <div class="card">
+            <h3 style="color:var(--navy); margin-bottom:12px;">General Commission & Matrix Payout Ledger</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Date</th><th>Earner ID</th><th>From Member</th><th>Income Type</th><th>Level</th><th>Credited (₹)</th></tr></thead>
+                <tbody id="adminGenPayoutBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div id="a-withdrawal" class="admin-tab hidden">
+          <div class="card">
+            <h3 id="adminWdrTitle" style="color:var(--navy); margin-bottom:12px;">Withdrawal Requests</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Date</th><th>Member</th><th>Requested</th><th>Deduction</th><th>Net Pay Now</th><th>Bank Account Details</th><th>Status</th><th>Action</th></tr>
+                </thead>
+                <tbody id="adminWdrBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div id="a-add-notif" class="admin-tab hidden">
+          <div class="grid-2">
+            <div class="card">
+              <h3 style="color:var(--navy); margin-bottom:12px;">Publish Motivational Popup Notification</h3>
+              <form onsubmit="submitAdminNotification(event)">
+                <div class="form-group">
+                  <label>Notification Headline *</label>
+                  <input type="text" id="an_title" class="form-control" placeholder="e.g. Daily Target Motivation!" required />
+                </div>
+                <div class="form-group">
+                  <label>Motivational Thought / Message *</label>
+                  <textarea id="an_msg" class="form-control" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit & Broadcast to All Users</button>
+              </form>
+            </div>
+            <div class="card">
+              <h3 style="color:var(--navy); margin-bottom:12px;">Active Broadcast Notifications</h3>
+              <div id="adminNotifList"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="a-add-qr" class="admin-tab hidden">
+          <div class="card" style="max-width:620px;">
+            <h3 style="color:var(--navy); margin-bottom:12px;">Update Company Bank & Payment QR Code</h3>
+            <form onsubmit="submitAdminBankQr(event)">
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Bank Name *</label>
+                  <input type="text" id="ab_bankName" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label>Bank Account Number *</label>
+                  <input type="text" id="ab_accNum" class="form-control" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>IFSC Code *</label>
+                  <input type="text" id="ab_ifsc" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label>Account Holder Name *</label>
+                  <input type="text" id="ab_holder" class="form-control" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>UPI ID</label>
+                  <input type="text" id="ab_upi" class="form-control" />
+                </div>
+                <div class="form-group">
+                  <label>Select Type (Fixed)</label>
+                  <input type="text" class="form-control" value="QR Code Image" readonly style="background:#f1f5f9;" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Upload QR Code Image (Max 500KB)</label>
+                <input type="file" id="ab_qrFile" class="form-control" accept="image/jpeg,image/png,image/webp" />
+              </div>
+              <button type="submit" class="btn btn-primary">Update Bank & QR for All Users</button>
+            </form>
+          </div>
+        </div>
+
+        <div id="a-packages" class="admin-tab hidden">
+          <div class="grid-2">
+            <div class="card">
+              <h3 style="color:var(--navy); margin-bottom:12px;">Add / Update Joining & Top-Up Package</h3>
+              <form onsubmit="submitAdminPackage(event)">
+                <div class="form-group">
+                  <label>Select Existing Package to Edit (or Leave Blank for New)</label>
+                  <select id="ap_editId" class="form-control" onchange="fillPackageForm()">
+                    <option value="">-- Create New Package --</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label>Package Name *</label>
+                  <input type="text" id="ap_name" class="form-control" required />
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label>Package Type *</label>
+                    <select id="ap_type" class="form-control">
+                      <option value="joining">Joining Package (1st Activation)</option>
+                      <option value="topup">Top-Up Package (After Activation)</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label>Package Cost (₹) *</label>
+                    <input type="number" id="ap_cost" class="form-control" required />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label>Description</label>
+                  <input type="text" id="ap_desc" class="form-control" />
+                </div>
+                <button type="submit" class="btn btn-primary">Save Package</button>
+              </form>
+            </div>
+            <div class="card">
+              <h3 style="color:var(--navy); margin-bottom:12px;">Configured Packages</h3>
+              <div id="adminPkgList"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="a-settings" class="admin-tab hidden">
+          <div class="card" style="max-width:540px;">
+            <h3 style="color:var(--navy); margin-bottom:12px;">Withdrawal & Admin Charge Settings</h3>
+            <form onsubmit="submitAdminSettings(event)">
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Minimum Payout (₹) *</label>
+                  <input type="number" id="as_min" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label>Maximum Daily Payout (₹) *</label>
+                  <input type="number" id="as_max" class="form-control" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Admin + Tax Deduction (%) *</label>
+                  <input type="number" id="as_ded" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label>Direct Referrals Needed for Withdrawal *</label>
+                  <input type="number" id="as_dir" class="form-control" required />
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary">Submit & Apply to All Users</button>
+            </form>
+          </div>
+        </div>
+
+        <div id="a-password" class="admin-tab hidden">
+          <div class="card" style="max-width:520px;">
+            <h3 style="color:var(--navy); margin-bottom:12px;">Update Admin Credentials & Password</h3>
+            <form onsubmit="submitAdminPassword(event)">
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Update Admin Name</label>
+                  <input type="text" id="apw_name" class="form-control" />
+                </div>
+                <div class="form-group">
+                  <label>Update Admin Email</label>
+                  <input type="email" id="apw_email" class="form-control" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Old Password *</label>
+                <input type="password" id="apw_old" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label>New Password</label>
+                <input type="password" id="apw_new" class="form-control" placeholder="Leave blank to keep current password" />
+              </div>
+              <div class="form-group">
+                <label>Confirm Password</label>
+                <input type="password" id="apw_confirm" class="form-control" />
+              </div>
+              <button type="submit" class="btn btn-primary">Update Admin Details</button>
+            </form>
+          </div>
+        </div>
+
+        <div id="a-inquiries" class="admin-tab hidden">
+          <div class="card">
+            <h3 style="color:var(--navy); margin-bottom:12px;">Customer & Public Inquiries</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Date</th><th>Full Name</th><th>Mobile</th><th>Gmail</th><th>City / State</th><th>Address</th><th>Inquiry Detail</th></tr></thead>
+                <tbody id="adminInqBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="/admin-app.js"></script>
+</body>
+</html>
